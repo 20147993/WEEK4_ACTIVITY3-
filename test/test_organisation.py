@@ -1,12 +1,16 @@
 # test_organization.py
 import unittest
-
+from src.organisation import Organisation
 
 # Create an organization
 class TestOrganisation(unittest.TestCase):
     # test that we create a name
+    def test_add_organisation(self):
+        org = Organisation('Jacob Org')
+        self.assertEqual(org.name, 'Jacob Org')
 
-    pass
+
+    #pass
         # arrange
        
 
