@@ -8,8 +8,11 @@ class TestOrganisation(unittest.TestCase):
     def test_add_organisation(self):
         org = Organisation('Jacob Org')
         self.assertEqual(org.name, 'Jacob Org')
-(''
- '')
+    def test_can_add_contact(self):
+        org = Organisation('Jacob Org')
+        contact = Organisation('')
+
+
 
     #pass
         # arrange
